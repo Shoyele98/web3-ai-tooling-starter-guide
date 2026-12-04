@@ -64,3 +64,28 @@ Try these:
 - Add a new transaction to the list
 - Change a category from "in" to "out"
 - Add a print line that shows the average transaction
+
+## Common problems
+
+python3: command not found
+Python is not installed, or it is called python on your system. Try python --version instead.
+
+No such file or directory
+You are not in the right folder. Make sure you are in the folder that contains examples/.
+
+The numbers look wrong
+Check the sample data. A missing comma or a wrong sign will change the totals.
+
+## What this teaches you
+
+- How to read structured data in Python
+- How to add it up and summarise it
+- How a dashboard starts — not with a fancy chart, but with a correct total
+
+Once this works, you can swap the sample data for real API data. The summary logic stays the same.
+
+## What to learn next
+
+- Add a second example that reads data from a JSON file
+- Try calling a public API that does not need a key
+- Write your own one-paragraph summary of what your script does, and add it to this guide

@@ -21,3 +21,4 @@ That is the same basic idea as a real dashboard: read data, sort it, summarise i
 - No extra libraries — this uses only Python's built-in tools
 
 Check Python with:
+python3 --version

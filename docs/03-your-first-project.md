@@ -22,3 +22,45 @@ That is the same basic idea as a real dashboard: read data, sort it, summarise i
 
 Check Python with:
 python3 --version
+
+If you see a version number, you are ready.
+
+## Step 1 — Create the example file
+
+In this repo, the example lives at:
+
+examples/summarise_transactions.py
+
+We will add that file next. For now, know what it does:
+
+1. It loads sample transactions from a small list inside the file.
+2. It adds up the amounts.
+3. It prints a short summary.
+
+No real wallet, no real money, no network call.
+
+## Step 2 — Run it
+
+From the project folder, run:
+
+python3 examples/summarise_transactions.py
+
+You should see something like:
+
+Transactions: 5
+Total in: 2.50 ETH
+Total out: 1.10 ETH
+Largest transaction: 1.20 ETH
+
+Your numbers will match the sample data in the file. If they do not, check that you saved the file exactly as given.
+
+## Step 3 — Change one thing
+
+Try changing one sample amount in the file, then run it again. Watch the summary change.
+
+That is how you learn: change one thing, run it, see what happens.
+
+Try these:
+- Add a new transaction to the list
+- Change a category from "in" to "out"
+- Add a print line that shows the average transaction
